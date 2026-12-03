@@ -66,7 +66,7 @@ Follow these instructions to set up the project locally.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ronitrai27/clario-career_platform.git
+   git clone https://github.com/ompandeyco/clario-career_platform.git
    cd clario-career_platform
    ```
 
